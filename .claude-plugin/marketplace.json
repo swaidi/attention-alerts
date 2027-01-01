@@ -1,0 +1,12 @@
+{
+  "name": "swaidi-plugins",
+  "description": "Claude plugins by swaidi.",
+  "owner": { "name": "swaidi" },
+  "plugins": [
+    {
+      "name": "attention-alerts",
+      "source": "./",
+      "description": "Find out why you miss Claude's alerts when a task finishes or needs your input, and fix it."
+    }
+  ]
+}

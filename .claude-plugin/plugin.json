@@ -1,0 +1,10 @@
+{
+  "name": "attention-alerts",
+  "version": "1.0.0",
+  "description": "Find out why you miss Claude's alerts when a task finishes or needs your input, and fix it.",
+  "author": { "name": "swaidi", "url": "https://github.com/swaidi" },
+  "homepage": "https://github.com/swaidi/attention-alerts",
+  "repository": "https://github.com/swaidi/attention-alerts",
+  "license": "MIT",
+  "keywords": ["notifications", "alerts", "desktop", "productivity"]
+}
